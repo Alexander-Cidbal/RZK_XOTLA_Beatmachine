@@ -1,0 +1,660 @@
+
+C:\Users\braya\AppData\Local\arduino\sketches\A6FB5EFB35A4C3E31B83B5514C3FDC03/Bloom1.ino.elf:     file format elf32-littlearm
+
+SYMBOL TABLE:
+60000000 l    d  .text.headers	00000000 .text.headers
+60001400 l    d  .text.code	00000000 .text.code
+60001de0 l    d  .text.progmem	00000000 .text.progmem
+00000000 l    d  .text.itcm	00000000 .text.itcm
+000079e0 l    d  .fini	00000000 .fini
+000079e4 l    d  .ARM.exidx	00000000 .ARM.exidx
+20000000 l    d  .data	00000000 .data
+200016c0 l    d  .bss	00000000 .bss
+20200000 l    d  .bss.dma	00000000 .bss.dma
+70000000 l    d  .bss.extram	00000000 .bss.extram
+6000b088 l    d  .text.csf	00000000 .text.csf
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .ARM.attributes	00000000 .ARM.attributes
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_loclists	00000000 .debug_loclists
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_rnglists	00000000 .debug_rnglists
+00000000 l    d  .debug_line_str	00000000 .debug_line_str
+00000000 l    df *ABS*	00000000 bootdata.c
+00000000 l    df *ABS*	00000000 startup.c
+6000166c l     F .text.code	000000b8 flexspi2_psram_size
+60001400 l     F .text.code	00000012 memory_copy
+60001414 l     F .text.code	0000001c memory_clear.constprop.0
+60001430 l     F .text.code	000001c0 ResetHandler2
+00000000 l    df *ABS*	00000000 analog.c
+200023de l     O .bss	00000001 calibrating
+00000000 l    df *ABS*	00000000 tempmon.c
+20002398 l     O .bss	00000004 s_hotCount
+2000239c l     O .bss	00000004 s_hotTemp
+200023a0 l     O .bss	00000004 s_hot_ROOM
+200023a4 l     O .bss	00000004 s_roomC_hotC
+00000000 l    df *ABS*	00000000 usb.c
+00005a10 l     F .text.itcm	00000088 schedule_transfer
+00005a98 l     F .text.itcm	00000036 run_callbacks
+00005ad0 l     F .text.itcm	00000098 endpoint0_transmit.constprop.0
+20002014 l     O .bss	00000008 endpoint0_buffer
+2000201c l     O .bss	00000004 endpoint0_notify_mask
+200019c0 l     O .bss	00000008 endpoint0_setupdata
+20002020 l     O .bss	00000004 endpointN_notify_mask
+2000233c l     O .bss	00000008 reply_buffer
+200023e4 l     O .bss	00000001 sof_usage
+200023ee l     O .bss	00000001 usb_reboot_timer
+00000000 l    df *ABS*	00000000 crti.o
+00000000 l    df *ABS*	00000000 crtn.o
+00000000 l    df *ABS*	00000000 crtstuff.c
+00000020 l     F .text.itcm	00000000 register_tm_clones
+00000044 l     F .text.itcm	00000000 frame_dummy
+20002164 l     O .bss	00000000 object.0
+60001dd0 l     O .text.code	00000000 __frame_dummy_init_array_entry
+00000000 l    df *ABS*	00000000 Bloom1.ino.cpp
+00000238 l     F .text.itcm	0000001c __tcf_0
+00000254 l     F .text.itcm	0000001c __tcf_1
+00000de8 l     F .text.itcm	0000063c _GLOBAL__sub_I_midi
+20001a7c l     O .bss	00000008 cs::Bass::Double
+20001a84 l     O .bss	00000008 cs::Bass::Single
+20001a8c l     O .bss	00000008 cs::Bass::Triple
+20001a94 l     O .bss	00000008 cs::Chords::Diminished
+20001a9c l     O .bss	00000008 cs::Chords::MajorSeventh
+20001aa4 l     O .bss	00000008 cs::Chords::MajorFirstInv
+20001aac l     O .bss	00000008 cs::Chords::MinorFirstInv
+20001ab4 l     O .bss	00000008 cs::Chords::MajorSecondInv
+20001abc l     O .bss	00000008 cs::Chords::MinorSecondInv
+20001ac4 l     O .bss	00000008 cs::Chords::DominantSeventh
+20001acc l     O .bss	00000008 cs::Chords::Major
+20001ad4 l     O .bss	00000008 cs::Chords::Minor
+20001adc l     O .bss	00000008 cs::Chords::Augmented
+20000484 l     O .data	00000001 cs::Cable_1
+00000000 l    df *ABS*	00000000 Control_Surface_Class.cpp
+00001c6c l     F .text.itcm	00000084 cs::Control_Surface_::getInstance() [clone .part.0]
+000022f0 l     F .text.itcm	00000024 _GLOBAL__sub_I__ZN2cs16Control_Surface_11getInstanceEv
+200019c8 l     O .bss	00000004 guard variable for cs::Control_Surface_::getInstance()::instance
+20001ae4 l     O .bss	00000068 cs::Control_Surface_::getInstance()::instance
+00000000 l    df *ABS*	00000000 eh_alloc.o
+00006e9c l     F .text.itcm	00000028 _GLOBAL__sub_I__ZN9__gnu_cxx9__freeresEv
+00000000 l    df *ABS*	00000000 DebugMIDI_Interface.cpp
+60001de0 l     O .text.progmem	00000012 cs::DebugMIDIMessageNames::PitchBend
+60001df4 l     O .text.progmem	00000012 cs::DebugMIDIMessageNames::ChannelPressure
+60001e08 l     O .text.progmem	00000012 cs::DebugMIDIMessageNames::ProgramChange
+60001e1c l     O .text.progmem	00000012 cs::DebugMIDIMessageNames::ControlChange
+60001e30 l     O .text.progmem	00000012 cs::DebugMIDIMessageNames::KeyPressure
+60001e44 l     O .text.progmem	00000012 cs::DebugMIDIMessageNames::NoteOn
+60001e58 l     O .text.progmem	00000012 cs::DebugMIDIMessageNames::NoteOff
+20000468 l     O .data	0000001c cs::DebugMIDIMessageNames::MIDIStatusTypeNames
+00000000 l    df *ABS*	00000000 usb_desc.c
+20001380 l     O .data	00000012 device_descriptor
+60001fd0 l     O .text.progmem	0000000a qualifier_descriptor
+00000000 l    df *ABS*	00000000 Exit.cpp
+00000000 l    df *ABS*	00000000 Button.cpp
+00000000 l    df *ABS*	00000000 ExtendedIOElement.cpp
+00000000 l    df *ABS*	00000000 ExtendedInputOutput.cpp
+00000000 l    df *ABS*	00000000 PrintStream.cpp
+200013ca l     O .data	00000001 AH::casePrintStream
+00000000 l    df *ABS*	00000000 MIDI_Interface.cpp
+00000000 l    df *ABS*	00000000 MIDI_Pipes.cpp
+00002d98 l     F .text.itcm	00000090 cs::MIDI_Pipe::unstallDownstream(cs::MIDIStaller*, cs::MIDI_Source*) [clone .part.0]
+00002e40 l     F .text.itcm	00000090 cs::MIDI_Pipe::stallDownstream(cs::MIDIStaller*, cs::MIDI_Source*) [clone .part.0]
+00000000 l    df *ABS*	00000000 MIDI_MessageTypes.cpp
+00000000 l    df *ABS*	00000000 SerialMIDI_Parser.cpp
+00000000 l    df *ABS*	00000000 SysExBuffer.cpp
+00000000 l    df *ABS*	00000000 EventResponder.cpp
+00000000 l    df *ABS*	00000000 Print.cpp
+00004e28 l     F .text.itcm	0000007e Print::printNumber(unsigned long, unsigned char, unsigned char) [clone .part.0]
+00000000 l    df *ABS*	00000000 clockspeed.c
+00000000 l    df *ABS*	00000000 delay.c
+00000000 l    df *ABS*	00000000 digital.c
+00000000 l    df *ABS*	00000000 main.cpp
+00000000 l    df *ABS*	00000000 memcpy-armv7m.S.o
+00000000 l    df *ABS*	00000000 new.cpp
+00000000 l    df *ABS*	00000000 nonstd.c
+00000000 l    df *ABS*	00000000 pwm.c
+00000000 l    df *ABS*	00000000 usb_inst.cpp
+00000000 l    df *ABS*	00000000 usb_midi.c
+00006344 l     F .text.itcm	00000060 rx_queue_transfer
+000063a4 l     F .text.itcm	00000064 rx_event
+20002344 l     O .bss	00000004 rx_available
+2000234c l     O .bss	0000000c rx_count
+200023e0 l     O .bss	00000001 rx_head
+20002368 l     O .bss	0000000c rx_index
+20002384 l     O .bss	00000007 rx_list
+200023cc l     O .bss	00000002 rx_packet_size
+200023e2 l     O .bss	00000001 rx_tail
+20001700 l     O .bss	000000c0 rx_transfer
+200023e5 l     O .bss	00000001 transmit_previous_timeout
+200023d0 l     O .bss	00000002 tx_available
+200023e7 l     O .bss	00000001 tx_head
+200023e9 l     O .bss	00000001 tx_noautoflush
+200023d4 l     O .bss	00000002 tx_packet_size
+200018c0 l     O .bss	00000080 tx_transfer
+202000a0 l     O .bss.dma	00000c00 rx_buffer
+20200ca0 l     O .bss.dma	00000800 txbuffer
+00000000 l    df *ABS*	00000000 usb_serial.c
+00006570 l     F .text.itcm	00000060 rx_queue_transfer
+202014a0 l     O .bss.dma	00001000 rx_buffer
+000065d0 l     F .text.itcm	000000b4 rx_event
+00006684 l     F .text.itcm	00000090 usb_serial_flush_callback
+202024a0 l     O .bss.dma	00002000 txbuffer
+00006714 l     F .text.itcm	000001b8 usb_serial_write.part.0
+20002348 l     O .bss	00000004 rx_available
+20002358 l     O .bss	00000010 rx_count
+200023e1 l     O .bss	00000001 rx_head
+20002374 l     O .bss	00000010 rx_index
+2000238c l     O .bss	00000009 rx_list
+200023ce l     O .bss	00000002 rx_packet_size
+200023e3 l     O .bss	00000001 rx_tail
+200017c0 l     O .bss	00000100 rx_transfer
+200023e6 l     O .bss	00000001 transmit_previous_timeout
+200023d2 l     O .bss	00000002 tx_available
+200023e8 l     O .bss	00000001 tx_head
+200023ea l     O .bss	00000001 tx_noautoflush
+200023d6 l     O .bss	00000002 tx_packet_size
+20001940 l     O .bss	00000080 tx_transfer
+00000000 l    df *ABS*	00000000 yield.cpp
+200023dd l     O .bss	00000001 yield::running
+00000000 l    df *ABS*	00000000 rtc.c
+00000000 l    df *ABS*	00000000 sm_pool.c
+00000000 l    df *ABS*	00000000 atexit_arm.o
+00000000 l    df *ABS*	00000000 libc_a-malloc.o
+00000000 l    df *ABS*	00000000 libc_a-mallocr.o
+00000000 l    df *ABS*	00000000 libc_a-mlock.o
+00000000 l    df *ABS*	00000000 libc_a-cxa_atexit.o
+00000000 l    df *ABS*	00000000 libc_a-isxdigit.o
+00000000 l    df *ABS*	00000000 libc_a-tolower.o
+00000000 l    df *ABS*	00000000 libc_a-memset.o
+00000000 l    df *ABS*	00000000 libc_a-sbrkr.o
+00000000 l    df *ABS*	00000000 libc_a-errno.o
+00000000 l    df *ABS*	00000000 libc_a-init.o
+00000000 l    df *ABS*	00000000 libc_a-lock.o
+00000000 l    df *ABS*	00000000 libc_a-strlen.o
+00000000 l    df *ABS*	00000000 libc_a-__atexit.o
+00000000 l    df *ABS*	00000000 libc_a-freer.o
+00000000 l    df *ABS*	00000000 libc_a-ctype_.o
+00000000 l    df *ABS*	00000000 libc_a-impure.o
+00000000 l    df *ABS*	00000000 libc_a-__call_atexit.o
+00000000 l    df *ABS*	00000000 Teensy-USB-MIDI-name.c
+00000000 l    df *ABS*	00000000 DisplayElement.cpp
+00000000 l    df *ABS*	00000000 HardwareSerial.cpp
+60001d90 l     F .text.code	00000008 __usb_init_serialnumber_veneer
+60001d98 l     F .text.code	00000008 __memset_veneer
+60001da0 l     F .text.code	00000008 __pwm_init_veneer
+60001da8 l     F .text.code	00000008 __delay_veneer
+60001db0 l     F .text.code	00000008 ____libc_init_array_veneer
+60001db8 l     F .text.code	00000008 __sm_set_pool_veneer
+60001dc0 l     F .text.code	00000008 __set_arm_clock_veneer
+60001dc8 l     F .text.code	00000008 __main_veneer
+000079d0 l     F .text.itcm	00000008 ___reboot_Teensyduino__veneer
+000079d8 l     F .text.itcm	00000008 ___init_veneer
+00002324  w    F .text.itcm	00000028 cs::StreamDebugMIDI_Interface::~StreamDebugMIDI_Interface()
+000026bc g     F .text.itcm	00000098 cs::PrintDebugMIDI_Base::sendSysExImpl(Print&, cs::SysExMessage)
+00006af4 g     F .text.itcm	00000018 usb_serial_available
+0000231c g     F .text.itcm	00000002 cs::StreamDebugMIDI_Output::sendNowImpl()
+00002290 g     F .text.itcm	00000060 cs::Control_Surface_::loop()
+6000172c g     F .text.code	00000002 startup_default_late_hook
+00002d40 g     F .text.itcm	0000004e cs::MIDI_Pipe::unstallUpstream(cs::MIDIStaller*, cs::MIDI_Sink*)
+00006cc4  w    F .text.itcm	000000d8 yield
+000007bc  w    F .text.itcm	00000040 AH::AnalogMultiplex<(unsigned char)4>::~AnalogMultiplex()
+000015b0 g     F .text.itcm	00000004 AH::ExtendedIOElement::getEnd() const
+200023c8 g     O .bss	00000004 usb_timer1_callback
+000028bc g     F .text.itcm	00000012 cs::StreamDebugMIDI_Interface::sendRealTimeImpl(cs::RealTimeMessage)
+200005b4 g     O .data	0000001c vtable for cs::MIDI_Source
+60001e84 g     O .text.progmem	00000018 usb_string_manufacturer_name_default
+60001848 g     F .text.code	00000274 configure_external_ram
+00000368  w    F .text.itcm	0000000e cs::Chord<(unsigned char)1>::~Chord()
+00002b4c  w    F .text.itcm	00000006 cs::MIDI_Callbacks::onRealTimeMessage(cs::MIDI_Interface&, cs::RealTimeMessage)
+20001ce0 g     O .bss	00000001 __lock___atexit_recursive_mutex
+2000059c  w    O .data	00000018 vtable for cs::NoteButton
+00001918 g     F .text.itcm	000000b8 AH::operator<<(Print&, unsigned char)
+00000388  w    F .text.itcm	0000000e cs::Chord<(unsigned char)2>::~Chord()
+000023b0  w    F .text.itcm	00000030 non-virtual thunk to cs::StreamDebugMIDI_Interface::~StreamDebugMIDI_Interface()
+00004db4 g     F .text.itcm	00000002 cs::SysExBuffer::getBuffer() const
+00000ccc  w    F .text.itcm	00000026 AH::AnalogMultiplex<(unsigned char)4>::digitalReadBuffered(unsigned int)
+00007450 g     F .text.itcm	0000000c __malloc_unlock
+00004a2c g     F .text.itcm	0000015c cs::enum_to_string(cs::MIDIMessageType)
+00001424 g     F .text.itcm	00000046 AH::fatalErrorExit()
+0000179c g     F .text.itcm	0000001e AH::operator<<(Print&, __FlashStringHelper const*)
+200023d9 g     O .bss	00000001 HardwareSerialIMXRT::s_count_serials_with_serial_events
+60001618 g     F .text.code	00000054 analog_init
+00000088  w    F .text.itcm	00000038 cs::MIDI_Interface::sinkMIDIfromPipe(cs::SysExMessage)
+00002c68 g     F .text.itcm	00000030 cs::MIDI_Interface::onSysCommonMessage(cs::SysCommonMessage)
+00001be0 g     F .text.itcm	00000012 cs::Control_Surface_::sinkMIDIfromPipe(cs::SysCommonMessage)
+20000f44 g     O .data	00000004 F_CPU_ACTUAL
+00003c0c  w    F .text.itcm	000000f0 cs::MIDI_Pipe::sinkMIDIfromPipe(cs::RealTimeMessage)
+00002b1c g     F .text.itcm	00000008 cs::StreamDebugMIDI_Interface::update()
+000079ec g       .ARM.exidx	00000000 __exidx_end
+00000cf4  w    F .text.itcm	00000058 AH::ExtendedIOElement::digitalRead(unsigned int)
+200023d8 g     O .bss	00000001 EventResponder::runningFromYield
+00000280  w    F .text.itcm	00000002 AH::AnalogMultiplex<(unsigned char)4>::updateBufferedOutputs()
+00000434  w    F .text.itcm	0000002c non-virtual thunk to cs::USBDebugMIDI_Interface::~USBDebugMIDI_Interface()
+000059b0 g     F .text.itcm	00000060 tempmonGetTemp
+20001a1c  w    O .bss	00000008 AH::UpdatableCRTP<cs::MIDIInputElement<(cs::MIDIMessageType)160> >::updatables
+20000f60 g     O .data	00000004 __atexit_recursive_mutex
+00007554 g     F .text.itcm	0000000c __errno
+60001000 g     O .text.headers	00000020 ImageVectorTable
+00004518 g     F .text.itcm	000001a0 cs::MIDI_Source::sourceMIDItoPipe(cs::SysCommonMessage)
+0000159c g     F .text.itcm	00000012 AH::ExtendedIOElement::pin(unsigned int) const
+200019e4 g     O .bss	00000004 EventResponder::firstInterrupt
+000062cc g     F .text.itcm	00000004 usb_transfer_status
+00006e0c g     F .text.itcm	00000084 sm_set_pool
+00000298  w    F .text.itcm	00000004 cs::Chord<(unsigned char)1>::begin() const
+200019ec g     O .bss	00000020 HardwareSerialIMXRT::s_serials_with_serial_events
+20001a6c g     O .bss	00000008 cs::DisplayElement::elements
+0000633c  w    F .text.itcm	00000008 usb_serial_class::write(unsigned char const*, unsigned int)
+20000a18 g     O .data	00000370 digital_pin_to_info_PGM
+00000ca4  w    F .text.itcm	00000026 AH::AnalogMultiplex<(unsigned char)4>::digitalRead(unsigned int)
+200004fc  w    O .data	00000044 vtable for AH::AnalogMultiplex<(unsigned char)4>
+2000067c g     O .data	00000048 vtable for cs::Control_Surface_
+20002024 g     O .bss	00000004 errno
+000023e0  w    F .text.itcm	00000030 cs::StreamDebugMIDI_Interface::~StreamDebugMIDI_Interface()
+0000088c  w    F .text.itcm	00000040 cs::CCPotentiometer::~CCPotentiometer()
+000079e8 g       .text.itcm	00000000 _etext
+200016c0 g       .bss	00000000 _sbss
+00004d90 g     F .text.itcm	0000000e cs::SysExBuffer::add(unsigned char)
+00001bdc  w    F .text.itcm	00000002 cs::DisplayInterface::drawBackground()
+00002be0 g     F .text.itcm	0000001c cs::MIDI_Interface::getDefault()
+0000048c  w    F .text.itcm	00000038 non-virtual thunk to cs::USBDebugMIDI_Interface::~USBDebugMIDI_Interface()
+00004d88 g     F .text.itcm	00000008 cs::SysExBuffer::end()
+00005438 g     F .text.itcm	00000024 digitalRead
+00001ec4  w    F .text.itcm	00000048 non-virtual thunk to cs::Control_Surface_::~Control_Surface_()
+60001fdc g       *ABS*	00000000 _stextload
+0000146c g     F .text.itcm	0000001a AH::Button::Button(AH::ExtIO::pin_t)
+00000b08 g     F .text.itcm	0000000c loop
+00005678 g     F .text.itcm	0000007a flexpwm_init
+00001790 g     F .text.itcm	0000000c AH::dec(Print&)
+000064cc g     F .text.itcm	000000a4 usb_midi_flush_output
+60001730 g     F .text.code	00000004 startup_debug_reset
+00006190 g     F .text.itcm	00000064 usb_config_rx
+00002380  w    F .text.itcm	00000030 non-virtual thunk to cs::StreamDebugMIDI_Interface::~StreamDebugMIDI_Interface()
+00001e80  w    F .text.itcm	00000044 cs::Control_Surface_::~Control_Surface_()
+00003580  w    F .text.itcm	000000a4 cs::MIDI_Pipe::sinkMIDIfromPipe(cs::ChannelMessage)
+2000217c g     O .bss	000001c0 potentiometers
+00001ffc g     F .text.itcm	0000000c cs::Control_Surface_::sendChannelMessageImpl(cs::ChannelMessage)
+200019e0 g     O .bss	00000004 EventResponder::lastInterrupt
+00004d2c g     F .text.itcm	0000004c cs::SerialMIDI_Parser::resume()
+20001a3c  w    O .bss	00000008 AH::UpdatableCRTP<cs::MIDIInputElement<(cs::MIDIMessageType)224> >::updatables
+000054dc g     F .text.itcm	00000134 memcpy
+0000146c g     F .text.itcm	0000001a AH::Button::Button(AH::ExtIO::pin_t)
+00002218 g     F .text.itcm	00000078 cs::Control_Surface_::updateDisplays()
+200016c0 g     O .data	00000000 .hidden __TMC_END__
+200013cb g     O .data	00000001 AH::formatPrintStream
+200007a4 g     O .data	00000098 vtable for cs::StreamDebugMIDI_Interface
+000002c0  w    F .text.itcm	000000a8 cs::MIDIFilteredAnalog<cs::ContinuousCCSender>::update()
+200023b0 g     O .bss	00000004 systick_millis_count
+00000070  w    F .text.itcm	00000002 cs::MIDI_Sink::getFinalSink()
+200023ec g     O .bss	00000001 usb_configuration
+00006dc0 g     F .text.itcm	0000004c sm_align_pool
+60000000 g     O .text.headers	00000200 FlexSPI_NOR_Config
+00002318  w    F .text.itcm	00000002 non-virtual thunk to cs::MIDI_Interface::begin()
+20001a54  w    O .bss	00000008 AH::UpdatableCRTP<AH::Updatable<cs::MIDI_Interface> >::updatables
+00007478 g     F .text.itcm	00000014 tolower
+00003288 g     F .text.itcm	000000a8 cs::MIDI_Pipe::~MIDI_Pipe()
+000015b8 g     F .text.itcm	00000008 AH::ExtendedIOElement::getAll()
+00002410  w    F .text.itcm	00000038 non-virtual thunk to cs::StreamDebugMIDI_Interface::~StreamDebugMIDI_Interface()
+60001e84  w    O .text.progmem	00000018 usb_string_manufacturer_name
+0000090c  w    F .text.itcm	00000040 cs::NoteButton::~NoteButton()
+00002f04 g     F .text.itcm	0000001e cs::MIDI_Source::connectSinkPipe(cs::MIDI_Pipe*)
+00006ec4 g     F .text.itcm	00000010 malloc
+00002ce4  w    F .text.itcm	0000000c non-virtual thunk to cs::MIDI_Pipe::getInitialSource()
+000000c0  w    F .text.itcm	0000001e cs::MIDI_Interface::sinkMIDIfromPipe(cs::RealTimeMessage)
+00002f24 g     F .text.itcm	00000040 cs::MIDI_Source::stall(cs::MIDIStaller*)
+00001548 g     F .text.itcm	0000001c AH::ExtendedIOElement::beginAll()
+0000088c  w    F .text.itcm	00000040 cs::CCPotentiometer::~CCPotentiometer()
+60001c48 g     F .text.code	000000e8 usb_init
+00002ed0 g     F .text.itcm	00000016 cs::MIDI_Pipe::stallDownstream(cs::MIDIStaller*, cs::MIDI_Source*)
+00000a24  w    F .text.itcm	00000048 cs::NoteButton::~NoteButton()
+200023db g     O .bss	00000001 AH::leadingZerosPrintStream
+00002d90 g     F .text.itcm	00000008 non-virtual thunk to cs::MIDI_Pipe::unstallUpstream(cs::MIDIStaller*, cs::MIDI_Sink*)
+20000584  w    O .data	00000018 vtable for cs::MIDIButton<cs::DigitalNoteSender>
+0000028c  w    F .text.itcm	00000004 cs::Chord<(unsigned char)3>::end() const
+00004198 g     F .text.itcm	000002b8 cs::MIDI_Source::sourceMIDItoPipe(cs::SysExMessage)
+0000016c  w    F .text.itcm	00000040 AH::UpdatableCRTP<AH::Updatable<AH::NormalUpdatable> >::~UpdatableCRTP()
+00002b44  w    F .text.itcm	00000006 cs::MIDI_Callbacks::onSysCommonMessage(cs::MIDI_Interface&, cs::SysCommonMessage)
+20001d18 g     O .bss	00000004 __malloc_top_pad
+0000006c  w    F .text.itcm	00000002 cs::MIDI_Sink::unstallDownstream(cs::MIDIStaller*, cs::MIDI_Source*)
+200023b4 g     O .bss	00000004 systick_safe_read
+aaaaaaab g       *ABS*	00000000 _flexram_bank_config
+20000f68 g     O .data	00000000 .hidden __dso_handle
+00002b54 g     F .text.itcm	0000008c cs::MIDI_Interface::~MIDI_Interface()
+00002008 g     F .text.itcm	000000ac cs::Control_Surface_::updateInputs()
+00004c28 g     F .text.itcm	000000ec cs::SerialMIDI_Parser::handleData(unsigned char)
+20000000 g       .data	00000000 _sdata
+60001f38 g     O .text.progmem	00000095 usb_config_descriptor_480
+000009dc  w    F .text.itcm	00000048 cs::MIDIButton<cs::DigitalNoteSender>::~MIDIButton()
+000031d0 g     F .text.itcm	00000058 non-virtual thunk to cs::MIDI_Pipe::~MIDI_Pipe()
+00007530 g     F .text.itcm	00000024 _sbrk_r
+60001724 g     F .text.code	00000002 startup_default_early_hook
+600015f0 g     F .text.code	00000028 ResetHandler
+00006b7c g     F .text.itcm	00000020 usb_serial_getchar
+000033e0 g     F .text.itcm	00000074 cs::MIDI_Source::~MIDI_Source()
+200023b8 g     O .bss	00000008 usb_cdc_line_coding
+000053e4 g     F .text.itcm	00000054 digitalWrite
+200019e8 g     O .bss	00000004 EventResponder::lastYield
+20001a74 g     O .bss	00000004 cs::MIDI_Interface::DefaultMIDI_Interface
+00006408 g     F .text.itcm	000000c4 usb_midi_configure
+000007fc  w    F .text.itcm	00000048 AH::UpdatableCRTP<AH::ExtendedIOElement>::~UpdatableCRTP()
+00000378  w    F .text.itcm	0000000e cs::Chord<(unsigned char)3>::~Chord()
+00002840 g     F .text.itcm	00000010 cs::StreamDebugMIDI_Interface::sendSysCommonImpl(cs::SysCommonMessage)
+20002028 g     O .bss	00000010 extmem_smalloc_pool
+20001d10 g     O .bss	00000004 __malloc_max_sbrked_mem
+00000294  w    F .text.itcm	00000004 cs::Chord<(unsigned char)2>::end() const
+0000545c g     F .text.itcm	00000070 pinMode
+00004070  w    F .text.itcm	00000128 void cs::MIDI_Pipe::acceptMIDIfromSource<cs::SysExMessage>(cs::SysExMessage)
+00000234  w    F .text.itcm	00000002 cs::Chord<(unsigned char)1>::~Chord()
+00002cf0 g     F .text.itcm	00000048 cs::MIDI_Pipe::stallUpstream(cs::MIDIStaller*, cs::MIDI_Sink*)
+00000844  w    F .text.itcm	00000048 AH::AnalogMultiplex<(unsigned char)4>::~AnalogMultiplex()
+00001cf0 g     F .text.itcm	00000190 cs::Control_Surface_::sinkMIDIfromPipe(cs::ChannelMessage)
+6000b400 g     O .text.csf	00000c00 hab_csf
+20280000 g       .text.csf	00000000 _heap_end
+000079e4 g       .ARM.exidx	00000000 __exidx_start
+70000000 g       .bss.extram	00000000 _extram_end
+200019dc g     O .bss	00000004 EventResponder::firstYield
+000018a4 g     F .text.itcm	00000074 AH::operator<<(Print&, AH::HexDump)
+00000274  w    F .text.itcm	00000002 AH::AnalogMultiplex<(unsigned char)4>::digitalWriteBuffered(unsigned int, unsigned char)
+00000640  w    F .text.itcm	00000060 cs::SerialDebugMIDI_Interface<usb_serial_class>::begin()
+00007560 g     F .text.itcm	00000048 __libc_init_array
+0000231c g     F .text.itcm	00000002 cs::StreamDebugMIDI_Interface::sendNowImpl()
+000006a0  w    F .text.itcm	00000060 non-virtual thunk to cs::SerialDebugMIDI_Interface<usb_serial_class>::begin()
+00006328  w    F .text.itcm	00000004 usb_serial_class::clear()
+00003624  w    F .text.itcm	000000b8 cs::MIDI_Pipe::mapForwardMIDI(cs::ChannelMessage)
+00005974  w    F .text.itcm	00000034 _sbrk
+600099c8 g       *ABS*	00000000 _sdataload
+00001784 g     F .text.itcm	0000000c AH::hex(Print&)
+000003a8  w    F .text.itcm	00000008 AH::AnalogMultiplex<(unsigned char)4>::pinModeBuffered(unsigned int, unsigned char)
+00000278  w    F .text.itcm	00000002 AH::AnalogMultiplex<(unsigned char)4>::analogWrite(unsigned int, unsigned short)
+0000022c  w    F .text.itcm	00000002 cs::Chord<(unsigned char)3>::~Chord()
+20000f64 g     O .data	00000004 __brkval
+200023eb g     O .bss	00000001 usb_cdc_line_rtsdtr
+00007468 g     F .text.itcm	00000010 isxdigit
+00000aa8  w    F .text.itcm	00000054 cs::NoteButton::NoteButton(AH::ExtIO::pin_t, cs::MIDIAddress, unsigned char)
+60001d84 g     F .text.code	00000000 _init
+00001488 g     F .text.itcm	00000008 AH::Button::begin()
+000068cc g     F .text.itcm	00000002 usb_serial_reset
+000002a0  w    F .text.itcm	0000001e cs::MIDIFilteredAnalog<cs::ContinuousCCSender>::begin()
+0000090c  w    F .text.itcm	00000040 cs::NoteButton::~NoteButton()
+00002ccc  w    F .text.itcm	0000000c cs::MIDI_Pipe::getFinalSink()
+00000ba4  w    F .text.itcm	0000004c void cs::MIDI_Interface::handleStall<cs::StreamDebugMIDI_Interface>(cs::StreamDebugMIDI_Interface*)
+60001ea0 g     O .text.progmem	00000095 usb_config_descriptor_12
+000015c0 g     F .text.itcm	0000003a AH::ExtIO::getIOElementOfPinOrNull(AH::ExtIO::pin_t)
+0000022c  w    F .text.itcm	00000002 cs::Chord<(unsigned char)3>::~Chord()
+00002b24 g     F .text.itcm	0000000a non-virtual thunk to cs::StreamDebugMIDI_Interface::update()
+20002420 g       .bss	00000000 _ebss
+00000bf8  w    F .text.itcm	0000000a non-virtual thunk to cs::StreamDebugMIDI_Interface::handleStall()
+000003d4  w    F .text.itcm	00000030 non-virtual thunk to cs::USBDebugMIDI_Interface::~USBDebugMIDI_Interface()
+00000734  w    F .text.itcm	00000040 AH::ExtendedIOElement::pinMode(unsigned int, unsigned char)
+000034d0 g     F .text.itcm	0000004a cs::MIDI_Pipe::handleStallers() const
+00000284  w    F .text.itcm	00000002 AH::AnalogMultiplex<(unsigned char)4>::updateBufferedInputs()
+00000074  w    F .text.itcm	00000002 cs::MIDI_Source::stallUpstream(cs::MIDIStaller*, cs::MIDI_Sink*)
+000001ec  w    F .text.itcm	00000040 AH::UpdatableCRTP<AH::ExtendedIOElement>::~UpdatableCRTP()
+202044a0 g       .bss.dma	00000000 _heap_start
+20000540  w    O .data	00000044 vtable for AH::ExtendedIOElement
+00002ff4 g     F .text.itcm	000000d8 cs::MIDI_Pipe::disconnect()
+20001ce4 g     O .bss	00000001 __lock___malloc_recursive_mutex
+000017dc g     F .text.itcm	00000024 AH::operator<<(Print&, char)
+2000086c  w    O .data	00000018 vtable for cs::Chord<(unsigned char)3>
+20001d1c g     O .bss	00000138 __sf
+00000001 g       *ABS*	00000000 _itcm_block_count
+000019d0  w    F .text.itcm	00000110 void AH::printHex<int>(Print&, int)
+00000500  w    F .text.itcm	00000038 non-virtual thunk to cs::USBDebugMIDI_Interface::~USBDebugMIDI_Interface()
+200016e0 g     O .bss	00000020 endpoint0_transfer_data
+000020b4 g     F .text.itcm	00000038 cs::Control_Surface_::beginDisplays()
+00005610 g     F .text.itcm	00000004 operator delete(void*, unsigned int)
+000056f4 g     F .text.itcm	000000f4 pwm_init
+20000f5c g     O .data	00000004 AH::Button::debounceTime
+000015b4 g     F .text.itcm	00000004 AH::ExtendedIOElement::getStart() const
+6000c000 g       .text.csf	00000000 __text_csf_end
+60001abc g     F .text.code	0000005c usb_pll_start
+00000c04  w    F .text.itcm	0000006c AH::AnalogMultiplex<(unsigned char)4>::prepareReading(unsigned char)
+00003228 g     F .text.itcm	00000060 non-virtual thunk to cs::MIDI_Pipe::~MIDI_Pipe()
+00001fa8 g     F .text.itcm	00000054 cs::Control_Surface_::connectDefaultMIDI_Interface()
+000001ac  w    F .text.itcm	00000040 AH::UpdatableCRTP<AH::Updatable<cs::MIDI_Interface> >::~UpdatableCRTP()
+200016c0 g     O .bss	00000020 endpoint0_transfer_ack
+200023c0 g     O .bss	00000004 usb_cdc_line_rtsdtr_millis
+00006288 g     F .text.itcm	00000028 usb_transmit
+00004e08 g     F .text.itcm	00000020 systick_isr
+000075ac g     F .text.itcm	00000002 __retarget_lock_release_recursive
+00000078  w    F .text.itcm	00000002 cs::MIDI_Source::unstallUpstream(cs::MIDIStaller*, cs::MIDI_Sink*)
+0000378c  w    F .text.itcm	00000110 cs::MIDI_Pipe::sinkMIDIfromPipe(cs::SysExMessage)
+20000f48 g     O .data	00000010 Serial
+00002b54 g     F .text.itcm	0000008c cs::MIDI_Interface::~MIDI_Interface()
+0000177c  w    F .text.itcm	00000006 usb_serial_class::write(unsigned char)
+60001724  w    F .text.code	00000002 startup_early_hook
+000008cc  w    F .text.itcm	00000040 cs::MIDIButton<cs::DigitalNoteSender>::~MIDIButton()
+00006ab0 g     F .text.itcm	00000044 usb_serial_peekchar
+00002b38  w    F .text.itcm	0000000c cs::MIDI_Callbacks::onSysExMessage(cs::MIDI_Interface&, cs::SysExMessage)
+00001804  w    F .text.itcm	000000a0 void AH::printHex<unsigned char>(Print&, unsigned char)
+0000016c  w    F .text.itcm	00000040 AH::UpdatableCRTP<AH::Updatable<AH::NormalUpdatable> >::~UpdatableCRTP()
+00004ff8 g     F .text.itcm	000002f0 set_arm_clock
+200023ac g     O .bss	00000004 systick_cycle_count
+200013b4 g     O .data	00000016 usb_string_serial_number_default
+000077c4 g     F .text.itcm	0000020c _free_r
+00001e80  w    F .text.itcm	00000044 cs::Control_Surface_::~Control_Surface_()
+00003ad0  w    F .text.itcm	000000b8 cs::MIDI_Pipe::mapForwardMIDI(cs::SysCommonMessage)
+00002fb8 g     F .text.itcm	0000003c cs::MIDI_Source::getStallerName() const
+20001b50 g     O .bss	00000190 __atexit0
+00006334  w    F .text.itcm	00000004 usb_serial_class::flush()
+20001a34  w    O .bss	00000008 AH::UpdatableCRTP<cs::MIDIInputElement<(cs::MIDIMessageType)208> >::updatables
+20001374 g     O .data	00000004 __malloc_sbrk_base
+00002320  w    F .text.itcm	00000004 usb_serial_class::read()
+200006c4  w    O .data	00000048 vtable for cs::TrueMIDI_SinkSource
+000059a8  w    F .text.itcm	00000004 __cxa_pure_virtual
+00006258 g     F .text.itcm	00000030 usb_prepare_transfer
+00002fa4 g     F .text.itcm	00000012 cs::MIDI_Source::getStaller() const
+000057e8 g     F .text.itcm	0000018c unused_interrupt_vector
+200023c4 g     O .bss	00000004 usb_timer0_callback
+60001b18 g     F .text.code	00000130 tempmon_init
+00001f58  w    F .text.itcm	00000050 non-virtual thunk to cs::Control_Surface_::~Control_Surface_()
+0000769c g     F .text.itcm	00000088 __register_exitproc
+20001a24  w    O .bss	00000008 AH::UpdatableCRTP<cs::MIDIInputElement<(cs::MIDIMessageType)176> >::updatables
+20002130 g     O .bss	00000034 muxKeyswitches
+00000234  w    F .text.itcm	00000002 cs::Chord<(unsigned char)1>::~Chord()
+00002314  w    F .text.itcm	00000002 cs::MIDI_Interface::begin()
+00006b0c g     F .text.itcm	00000070 usb_serial_flush_input
+00001580 g     F .text.itcm	0000001c AH::ExtendedIOElement::updateAllBufferedInputs()
+00002f64 g     F .text.itcm	00000040 cs::MIDI_Source::unstall(cs::MIDIStaller*)
+00001c08 g     F .text.itcm	00000064 cs::Control_Surface_::sinkMIDIfromPipe(cs::SysExMessage)
+00001ae0  w    F .text.itcm	000000c8 void AH::printBin<int>(Print&, int)
+00006b9c g     F .text.itcm	0000002c usb_serial_putchar
+00000025 g       *ABS*	00000000 _teensy_model_identifier
+20001ce8 g     O .bss	00000028 __malloc_current_mallinfo
+00002ee8 g     F .text.itcm	0000001c cs::MIDI_Sink::connectSourcePipe(cs::MIDI_Pipe*)
+00004d78 g     F .text.itcm	0000000e cs::SysExBuffer::start()
+00004f98 g     F .text.itcm	00000060 analogReadRes
+20000854  w    O .data	00000018 vtable for cs::Chord<(unsigned char)2>
+60001d30 g     F .text.code	00000054 _reboot_Teensyduino_
+60001728 g     F .text.code	00000002 startup_default_middle_hook
+00005b94 g     F .text.itcm	000005fc usb_isr
+0000745c g     F .text.itcm	0000000c __cxa_atexit
+00002484  w    F .text.itcm	0000003c non-virtual thunk to cs::StreamDebugMIDI_Interface::~StreamDebugMIDI_Interface()
+000016bc g     F .text.itcm	00000060 AH::ExtIO::digitalRead(AH::ExtIO::pin_t)
+200004a4  w    O .data	00000028 vtable for usb_serial_class
+000028d0  w    F .text.itcm	0000024c void cs::MIDI_Interface::updateIncoming<cs::StreamDebugMIDI_Interface>(cs::StreamDebugMIDI_Interface*)
+20001a2c  w    O .bss	00000008 AH::UpdatableCRTP<cs::MIDIInputElement<(cs::MIDIMessageType)192> >::updatables
+00001504 g     F .text.itcm	00000044 AH::ExtendedIOElement::ExtendedIOElement(unsigned int)
+00002cd8  w    F .text.itcm	0000000c cs::MIDI_Pipe::getInitialSource()
+200023a8 g     O .bss	00000004 scale_cpu_cycles_to_microseconds
+00002754 g     F .text.itcm	00000014 cs::StreamDebugMIDI_Interface::sendSysExImpl(cs::SysExMessage)
+00000404  w    F .text.itcm	00000030 non-virtual thunk to cs::USBDebugMIDI_Interface::~USBDebugMIDI_Interface()
+00002448  w    F .text.itcm	0000003c non-virtual thunk to cs::StreamDebugMIDI_Interface::~StreamDebugMIDI_Interface()
+00004b88 g     F .text.itcm	0000009e cs::SerialMIDI_Parser::handleNonRealTimeStatus(unsigned char)
+00002768 g     F .text.itcm	000000d8 cs::PrintDebugMIDI_Base::sendSysCommonImpl(Print&, cs::SysCommonMessage)
+000005d4  w    F .text.itcm	00000036 AH::AnalogMultiplex<(unsigned char)4>::begin()
+20000f6c g     O .data	00000408 __malloc_av_
+20001b4c g     O .bss	00000004 __atexit
+00001564 g     F .text.itcm	0000001c AH::ExtendedIOElement::updateAllBufferedOutputs()
+0000234c  w    F .text.itcm	00000034 non-virtual thunk to cs::StreamDebugMIDI_Interface::~StreamDebugMIDI_Interface()
+00000c70  w    F .text.itcm	00000034 AH::AnalogMultiplex<(unsigned char)4>::analogRead(unsigned int)
+00006c30 g     F .text.itcm	00000094 usb_serial_flush_output
+00002b30  w    F .text.itcm	00000006 cs::MIDI_Callbacks::onChannelMessage(cs::MIDI_Interface&, cs::ChannelMessage)
+00007444 g     F .text.itcm	0000000c __malloc_lock
+20001a0c  w    O .bss	00000008 AH::UpdatableCRTP<cs::MIDIOutputOnly>::updatables
+000003b0  w    F .text.itcm	00000024 cs::USBDebugMIDI_Interface::~USBDebugMIDI_Interface()
+00000230  w    F .text.itcm	00000002 cs::Chord<(unsigned char)2>::~Chord()
+000030cc g     F .text.itcm	00000048 cs::MIDI_Sink::disconnectSourcePipes()
+20001400 g     O .data	000002c0 _VectorsRam
+200023ef g     O .bss	00000001 yield_active_check_flags
+000075a8 g     F .text.itcm	00000002 __retarget_lock_acquire_recursive
+200023ed g     O .bss	00000001 usb_high_speed
+20001a5c  w    O .bss	00000008 AH::UpdatableCRTP<AH::Updatable<cs::Display> >::updatables
+0000748c g     F .text.itcm	000000a4 memset
+000007bc  w    F .text.itcm	00000040 AH::AnalogMultiplex<(unsigned char)4>::~AnalogMultiplex()
+000054cc g     F .text.itcm	00000010 main
+20000664  w    O .data	00000018 vtable for cs::CCPotentiometer
+0000027c  w    F .text.itcm	00000002 AH::AnalogMultiplex<(unsigned char)4>::analogWriteBuffered(unsigned int, unsigned short)
+00003ed0 g     F .text.itcm	000001a0 cs::MIDI_Source::sourceMIDItoPipe(cs::ChannelMessage)
+00002c2c g     F .text.itcm	0000003c cs::MIDI_Interface::onSysExMessage(cs::SysExMessage)
+20001d14 g     O .bss	00000004 __malloc_max_total_mem
+0000258c g     F .text.itcm	00000120 cs::PrintDebugMIDI_Base::sendChannelMessageImpl(Print&, cs::ChannelMessage)
+20001e54 g     O .bss	000001c0 buttons
+20200000 g     O .bss.dma	00000095 usb_descriptor_buffer
+00003454 g     F .text.itcm	0000007c cs::MIDI_Source::~MIDI_Source()
+20000884 g     O .data	00000064 vtable for cs::MIDI_Pipe
+000001ac  w    F .text.itcm	00000040 AH::UpdatableCRTP<AH::Updatable<cs::MIDI_Interface> >::~UpdatableCRTP()
+000062d0 g     F .text.itcm	00000058 usb_init_serialnumber
+60001de0 g       .text.code	00000000 __init_array_end
+00006ee4 g     F .text.itcm	00000560 _malloc_r
+00002324  w    F .text.itcm	00000028 cs::StreamDebugMIDI_Interface::~StreamDebugMIDI_Interface()
+2000070c  w    O .data	00000098 vtable for cs::USBDebugMIDI_Interface
+00005390 g     F .text.itcm	00000054 micros
+20001a4c  w    O .bss	00000008 AH::UpdatableCRTP<AH::ExtendedIOElement>::updatables
+000024c0 g     F .text.itcm	000000cc cs::StreamDebugMIDI_Interface::read()
+00000994  w    F .text.itcm	00000048 cs::CCPotentiometer::~CCPotentiometer()
+00003a2c  w    F .text.itcm	000000a4 cs::MIDI_Pipe::sinkMIDIfromPipe(cs::SysCommonMessage)
+00001bf4 g     F .text.itcm	00000014 cs::Control_Surface_::sinkMIDIfromPipe(cs::RealTimeMessage)
+00007724 g     F .text.itcm	000000a0 _malloc_trim_r
+00006bc8 g     F .text.itcm	00000018 usb_serial_write
+60001e9c g     O .text.progmem	00000004 string0
+6000172c  w    F .text.code	00000002 startup_late_hook
+00006330  w    F .text.itcm	00000004 usb_serial_class::available()
+0000165c g     F .text.itcm	00000060 AH::ExtIO::digitalWrite(AH::ExtIO::pin_t, unsigned char)
+00004db8 g     F .text.itcm	00000006 cs::SysExBuffer::getLength() const
+20000000 g     O .data	00000280 endpoint_queue_head
+20001394 g     O .data	00000020 usb_string_product_name
+00003114 g     F .text.itcm	00000070 cs::MIDI_Sink::~MIDI_Sink()
+000052e8 g     F .text.itcm	000000a8 delay
+000079e0 g     F .fini	00000000 _fini
+2000083c  w    O .data	00000018 vtable for cs::Chord<(unsigned char)1>
+60001020 g     O .text.headers	0000000c BootData
+00004ea8 g     F .text.itcm	00000016 Print::print(long)
+000059ac g     F .text.itcm	00000004 Panic_Temp_isr
+000033e0 g     F .text.itcm	00000074 cs::MIDI_Source::~MIDI_Source()
+00003e08  w    F .text.itcm	000000c8 void cs::MIDI_Pipe::acceptMIDIfromSource<cs::ChannelMessage>(cs::ChannelMessage)
+00001490 g     F .text.itcm	00000074 AH::Button::update()
+20001a64  w    O .bss	00000008 AH::UpdatableCRTP<AH::Updatable<AH::NormalUpdatable> >::updatables
+200004cc  w    O .data	00000010 vtable for AH::UpdatableCRTP<AH::ExtendedIOElement>
+0000060c  w    F .text.itcm	00000034 AH::ExtendedIOElement::digitalWrite(unsigned int, unsigned char)
+2000137c g     O .data	00000004 _impure_ptr
+0000007c  w    F .text.itcm	00000002 cs::MIDI_Source::getInitialSource()
+200004dc  w    O .data	00000010 vtable for AH::UpdatableCRTP<AH::Updatable<cs::MIDI_Interface> >
+00003cfc  w    F .text.itcm	0000010c cs::MIDI_Pipe::mapForwardMIDI(cs::RealTimeMessage)
+60001dd0 g       .text.code	00000000 __preinit_array_end
+000020ec g     F .text.itcm	0000012c cs::Control_Surface_::begin()
+00001f0c  w    F .text.itcm	0000004c cs::Control_Surface_::~Control_Surface_()
+200008e8 g     O .data	0000002c vtable for cs::MIDI_Sink
+00005b68 g     F .text.itcm	0000002c usb_stop_sof_interrupts
+00000a6c  w    F .text.itcm	0000003c cs::CCPotentiometer::CCPotentiometer(AH::ExtIO::pin_t, cs::MIDIAddress)
+00000afc g     F .text.itcm	0000000c setup
+20000db4 g     O .data	0000006c usb_descriptor_list
+00000700  w    F .text.itcm	00000034 AH::ExtendedIOElement::analogWrite(unsigned int, unsigned short)
+00002850 g     F .text.itcm	0000006c cs::PrintDebugMIDI_Base::sendRealTimeImpl(Print&, cs::RealTimeMessage)
+000036dc  w    F .text.itcm	000000b0 void cs::MIDI_Pipe::sourceMIDItoSink<cs::SysExMessage>(cs::SysExMessage)
+00000774  w    F .text.itcm	00000048 AH::UpdatableCRTP<AH::Updatable<cs::MIDI_Interface> >::~UpdatableCRTP()
+00000124  w    F .text.itcm	00000048 cs::MIDI_Interface::sinkMIDIfromPipe(cs::SysCommonMessage)
+000003a0  w    F .text.itcm	00000008 AH::AnalogMultiplex<(unsigned char)4>::pinMode(unsigned int, unsigned char)
+20078000 g       .text.csf	00000000 _estack
+20001a78 g     O .bss	00000004 cs::Control_Surface
+00000aa8  w    F .text.itcm	00000054 cs::NoteButton::NoteButton(AH::ExtIO::pin_t, cs::MIDIAddress, unsigned char)
+00006be0 g     F .text.itcm	00000050 usb_serial_write_buffer_free
+00003b88  w    F .text.itcm	00000084 void cs::MIDI_Pipe::sourceMIDItoSink<cs::RealTimeMessage>(cs::RealTimeMessage)
+00000d4c  w    F .text.itcm	00000034 AH::AnalogMultiplex<(unsigned char)4>::analogReadBuffered(unsigned int)
+00001800 g     F .text.itcm	00000002 AH::operator<<(Print&, Print& (*)(Print&))
+200005d0 g     O .data	00000094 vtable for cs::MIDI_Interface
+000068d0 g     F .text.itcm	00000100 usb_serial_configure
+200016c0 g       .data	00000000 _edata
+000017bc g     F .text.itcm	0000001e AH::operator<<(Print&, char const*)
+200023df g     O .bss	00000001 external_psram_size
+00000270  w    F .text.itcm	00000002 AH::AnalogMultiplex<(unsigned char)4>::digitalWrite(unsigned int, unsigned char)
+000000e0  w    F .text.itcm	00000042 cs::MIDI_Interface::sinkMIDIfromPipe(cs::ChannelMessage)
+000008cc  w    F .text.itcm	00000040 cs::MIDIButton<cs::DigitalNoteSender>::~MIDIButton()
+00002c98 g     F .text.itcm	00000034 cs::MIDI_Interface::onRealTimeMessage(cs::RealTimeMessage)
+00006338  w    F .text.itcm	00000004 usb_serial_class::availableForWrite()
+00005614 g     F .text.itcm	00000062 ultoa
+200023da g     O .bss	00000001 AH::showbasePrintStream
+000026ac g     F .text.itcm	00000010 cs::StreamDebugMIDI_Interface::sendChannelMessageImpl(cs::ChannelMessage)
+00000398  w    F .text.itcm	00000006 cs::MIDIButton<cs::DigitalNoteSender>::begin()
+00001ba8 g     F .text.itcm	00000034 AH::operator<<(Print&, int)
+00004dc0 g     F .text.itcm	00000044 EventResponder::runFromInterrupt()
+20001378 g     O .data	00000004 __malloc_trim_threshold
+0000632c  w    F .text.itcm	00000004 usb_serial_class::peek()
+000004c4  w    F .text.itcm	0000003c non-virtual thunk to cs::USBDebugMIDI_Interface::~USBDebugMIDI_Interface()
+0000171c g     F .text.itcm	00000060 AH::ExtIO::analogRead(AH::ExtIO::pin_t)
+000015fc g     F .text.itcm	00000060 AH::ExtIO::pinMode(AH::ExtIO::pin_t, unsigned char)
+0000029c  w    F .text.itcm	00000004 cs::Chord<(unsigned char)1>::end() const
+00003288 g     F .text.itcm	000000a8 cs::MIDI_Pipe::~MIDI_Pipe()
+20000e20 g     O .data	00000120 _impure_data
+00002e28 g     F .text.itcm	00000016 cs::MIDI_Pipe::unstallDownstream(cs::MIDIStaller*, cs::MIDI_Source*)
+00000b14  w    F .text.itcm	00000090 void cs::MIDI_Interface::dispatchIncoming<cs::StreamDebugMIDI_Interface>(cs::StreamDebugMIDI_Interface*, cs::MIDIReadEvent)
+20000914 g     O .data	00000101 _ctype_
+00000a6c  w    F .text.itcm	0000003c cs::CCPotentiometer::CCPotentiometer(AH::ExtIO::pin_t, cs::MIDIAddress)
+00000290  w    F .text.itcm	00000004 cs::Chord<(unsigned char)2>::begin() const
+00003114 g     F .text.itcm	00000070 cs::MIDI_Sink::~MIDI_Sink()
+60001dd0 g       .text.code	00000000 __init_array_start
+200004ec  w    O .data	00000010 vtable for AH::UpdatableCRTP<AH::Updatable<AH::NormalUpdatable> >
+00004ee8 g     F .text.itcm	000000b0 analogRead
+20000f40 g     O .data	00000004 F_BUS_ACTUAL
+000001ec  w    F .text.itcm	00000040 AH::UpdatableCRTP<AH::ExtendedIOElement>::~UpdatableCRTP()
+20000d88 g     O .data	0000002a pin_to_channel
+0000094c  w    F .text.itcm	00000048 AH::UpdatableCRTP<AH::Updatable<AH::NormalUpdatable> >::~UpdatableCRTP()
+00000460  w    F .text.itcm	0000002c cs::USBDebugMIDI_Interface::~USBDebugMIDI_Interface()
+000039c8  w    F .text.itcm	00000064 void cs::MIDI_Pipe::sourceMIDItoSink<cs::SysCommonMessage>(cs::SysCommonMessage)
+0000351c  w    F .text.itcm	00000064 void cs::MIDI_Pipe::sourceMIDItoSink<cs::ChannelMessage>(cs::ChannelMessage)
+00000538  w    F .text.itcm	0000009c cs::MIDIButton<cs::DigitalNoteSender>::update()
+00000000 g       .text.itcm	00000000 _stext
+000075c0 g     F .text.itcm	000000dc strlen
+00000080  w    F .text.itcm	00000008 cs::MIDIStaller::getName() const
+00004da0 g     F .text.itcm	00000012 cs::SysExBuffer::hasSpaceLeft(unsigned char) const
+60001e6c g     O .text.progmem	00000018 usb_string_product_name_default
+00003184 g     F .text.itcm	0000004a cs::MIDI_Source::disconnectSinkPipes()
+200020fc g     O .bss	00000034 muxAnalog
+0000389c  w    F .text.itcm	0000012c cs::MIDI_Pipe::mapForwardMIDI(cs::SysExMessage)
+00000288  w    F .text.itcm	00000004 cs::Chord<(unsigned char)3>::begin() const
+60001728  w    F .text.code	00000002 startup_middle_hook
+60001734 g     F .text.code	00000114 configure_cache
+000003b0  w    F .text.itcm	00000024 cs::USBDebugMIDI_Interface::~USBDebugMIDI_Interface()
+00000d80  w    F .text.itcm	00000068 AH::ExtendedIOElement::analogRead(unsigned int)
+20000f58 g     O .data	00000004 AH::ExtendedIOElement::offset
+000046b8  w    F .text.itcm	00000128 void cs::MIDI_Pipe::acceptMIDIfromSource<cs::RealTimeMessage>(cs::RealTimeMessage)
+00001504 g     F .text.itcm	00000044 AH::ExtendedIOElement::ExtendedIOElement(unsigned int)
+60001dd0 g       .text.code	00000000 __preinit_array_start
+000062b0 g     F .text.itcm	0000001c usb_receive
+000047e0 g     F .text.itcm	0000024c cs::MIDI_Source::sourceMIDItoPipe(cs::RealTimeMessage)
+00000bf0  w    F .text.itcm	00000008 cs::StreamDebugMIDI_Interface::handleStall()
+0000c000 g       *ABS*	00000000 _flashimagelen
+00004d14 g     F .text.itcm	00000018 cs::SerialMIDI_Parser::feed(unsigned char)
+20001a44  w    O .bss	00000008 AH::UpdatableCRTP<cs::MIDIInputElement<(cs::MIDIMessageType)240> >::updatables
+00006e90 g     F .text.itcm	0000000a __aeabi_atexit
+00000068  w    F .text.itcm	00000002 cs::MIDI_Sink::stallDownstream(cs::MIDIStaller*, cs::MIDI_Source*)
+00006d9c g     F .text.itcm	00000024 rtc_get
+00004450  w    F .text.itcm	000000c8 void cs::MIDI_Pipe::acceptMIDIfromSource<cs::SysCommonMessage>(cs::SysCommonMessage)
+200023dc g     O .bss	00000001 AH::byteSeparatorPrintStream
+00000230  w    F .text.itcm	00000002 cs::Chord<(unsigned char)2>::~Chord()
+70000000 g       .bss.extram	00000000 _extram_start
+00004e04 g     F .text.itcm	00000004 pendablesrvreq_isr
+00002d38 g     F .text.itcm	00000008 non-virtual thunk to cs::MIDI_Pipe::stallUpstream(cs::MIDIStaller*, cs::MIDI_Sink*)
+000069d0 g     F .text.itcm	000000e0 usb_serial_read
+00004ec0 g     F .text.itcm	00000028 Print::printNumber(unsigned long, unsigned char, unsigned char)
+000061f4 g     F .text.itcm	00000064 usb_config_tx
+20001a14  w    O .bss	00000008 AH::UpdatableCRTP<cs::MIDIInputElement<(cs::MIDIMessageType)144> >::updatables
+00006ed4 g     F .text.itcm	00000010 free
+20002038 g     O .bss	000000c4 midi
+200013b4  w    O .data	00000016 usb_string_serial_number
+00003330 g     F .text.itcm	000000b0 cs::MIDI_Pipe::~MIDI_Pipe()
+00002bfc g     F .text.itcm	00000030 cs::MIDI_Interface::onChannelMessage(cs::ChannelMessage)
+
+
