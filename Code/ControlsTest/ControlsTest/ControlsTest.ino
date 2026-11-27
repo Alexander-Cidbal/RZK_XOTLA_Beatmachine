@@ -1,8 +1,8 @@
 #include <Control_Surface.h>
 
 //interfaz de depuración para ver los mensajes en el Serial Monitor (115200 baudios)
-//USBDebugMIDI_Interface midi;
-USBMIDI_Interface midi;
+USBDebugMIDI_Interface midi;
+//USBMIDI_Interface midi;
 
 
 // Multiplexor 1: Keyswitches (SIG en pin 4)
